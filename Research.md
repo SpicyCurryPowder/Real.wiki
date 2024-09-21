@@ -10,6 +10,9 @@ The research study includes methods like:
 
 * Probe
 
+## Analysis:
+our target users face challenges in trusting news published and shared on social media and other online platforms. They find it difficult to make informed judgments about the authenticity of posts due to a lack of relevant evidence to support them. Additionally, they are concerned about the significant risks and potential harm posed by these unverified posts.
+
 
 
 
