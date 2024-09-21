@@ -1,1 +1,7 @@
 During the week 8 standup, our team completed our research phase and analysed the data through which we had potentially identified the problem space and brainstormed ideas to build a usable app in social and mobile contexts. 
+
+We had a detailed analysis of our research through interviews, observations, and surveys which showed how users faced challenges in trusting news published and shared on social media and other online platforms. They found it difficult to make informed judgments about the authenticity of posts due to a lack of relevant evidence to support them. Additionally, they were concerned about the significant risks and potential harm posed by these unverified posts. During interviews participants mentioned how they would need a source they could verify and trust if the information posted is true and verified, they also highlighted their interest in how they would like to see how many people have viewed and verified the information posted allowing for a social interaction.
+
+We also examined similar apps, such as Twitter and other social media platforms, to understand how they verify information and mitigate the risks associated with unverified content and potential damage.
+
+
