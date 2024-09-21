@@ -11,4 +11,5 @@
 * [User testing](https://github.com/SpicyCurryPowder/Real/wiki/User-testing)
 * [Week 10 Standup](https://github.com/SpicyCurryPowder/Real/wiki/Week-10-Standup)
 * [API](https://github.com/SpicyCurryPowder/Real/wiki/API)
+* [Interactive prototype](https://github.com/SpicyCurryPowder/Real/wiki/Interactive-prototype)
 
