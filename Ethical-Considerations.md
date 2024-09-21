@@ -1,0 +1,1 @@
+Designs process with ethical considerations
