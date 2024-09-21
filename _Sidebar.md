@@ -2,6 +2,7 @@
 
 * [Introduction to project](https://github.com/SpicyCurryPowder/Real/wiki/Introduction-to-project-%E2%80%90-Real)
 * [Miro ‐ Project progress documentation](https://github.com/SpicyCurryPowder/Real/wiki/Miro-%E2%80%90-Project-progress-documentation)
+* [Milestone progress documentation](https://github.com/orgs/SpicyCurryPowder/projects/2/views/1)
 * [Ethical Considerations](https://github.com/SpicyCurryPowder/Real/wiki/Ethical-Considerations)
 * [Research](https://github.com/SpicyCurryPowder/Real/wiki/Research)
 * [Design Process](https://github.com/SpicyCurryPowder/Real/wiki/Design-Process)
@@ -9,3 +10,4 @@
 * [Prototype progress](https://github.com/SpicyCurryPowder/Real/wiki/Prototype-progress)
 * [User testing](https://github.com/SpicyCurryPowder/Real/wiki/User-testing)
 * [Week 10 Standup](https://github.com/SpicyCurryPowder/Real/wiki/Week-10-Standup)
+
