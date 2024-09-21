@@ -4,4 +4,8 @@ We had a detailed analysis of our research through interviews, observations, and
 
 We also examined similar apps, such as Twitter and other social media platforms, to understand how they verify information and mitigate the risks associated with unverified content and potential damage.
 
+Our team had insights from research and started working conceptual model for design. We started with user scenarios, storyboards and affinity diagrams. We aim to start low-fidelity and high-fidelity prototypes and move into the interactive prototype by week 9.
+
+### Feedback received from standup:
+
 
