@@ -4,6 +4,8 @@ Our app targets young users aged 18 to 24, leading us to employ research methods
 
 * Literature review
 
+* Observation
+
 * Interviews
 
 * Survey
