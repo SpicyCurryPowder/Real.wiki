@@ -1,0 +1,1 @@
+During the week 8 standup, our team completed our research phase and analysed the data through which we had potentially identified the problem space and brainstormed ideas to build a usable app in social and mobile contexts. 
