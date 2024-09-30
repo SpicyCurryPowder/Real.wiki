@@ -3,7 +3,7 @@ Team - Curry Powder
 - Josephine
 - Shaun Joe
 - Joyce Priyanka Rudayaraju
-- Keerthana 
+- Keerthana Balamurugan
 
 Introduction to the domain
 
