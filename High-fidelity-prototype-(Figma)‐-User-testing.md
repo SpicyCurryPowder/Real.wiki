@@ -1,8 +1,6 @@
 
 # User testing 1
 
-**High fidelity prototype - Fima**
-
 User testing - 1
 
 <img width="200" alt="image" src="https://github.com/user-attachments/assets/6e212e67-b9ce-4b96-9d9d-a79c5e2c930a">
