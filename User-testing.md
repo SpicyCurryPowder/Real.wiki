@@ -1,7 +1,7 @@
 User testing 1
 Medium fidelity prototype
 User testing - 1
-<img width="204" alt="image" src="https://github.com/user-attachments/assets/6e212e67-b9ce-4b96-9d9d-a79c5e2c930a">
+<img width="418" alt="image" src="https://github.com/user-attachments/assets/6e212e67-b9ce-4b96-9d9d-a79c5e2c930a">
 <img width="418" alt="image" src="https://github.com/user-attachments/assets/13473c7b-f78f-44d4-817e-8f9565953154">
 
 1. Objective of the Test:
