@@ -13,11 +13,11 @@ This paper talks draws out similarities in the people who proliferate fake news.
 
 
 # Observations
-1.Young people have difficulties in passing judgement on the credibility of news, relying more on ‘word-of-mouth’ than professional journalists for relevant news
+1. Young people have difficulties in passing judgement on the credibility of news, relying more on ‘word-of-mouth’ than professional journalists for relevant news
 
-2.For the youths, news is perceived as something that they feel is relevant to them to know in their daily lives, not what they should know
+2. For the youths, news is perceived as something that they feel is relevant to them to know in their daily lives, not what they should know
 
-3.Youths are more observant than we think and do not blindly follow the news as a 'matter of fact'. 
+3. Youths are more observant than we think and do not blindly follow the news as a 'matter of fact'. 
 
 4.People are driven by different motivations and have different characteristics, that can make anyone
 feel personally strongly against/for an uncertain situation.
