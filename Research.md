@@ -14,10 +14,14 @@ This paper talks draws out similarities in the people who proliferate fake news.
 
 # Observations
 1.Young people have difficulties in passing judgement on the credibility of news, relying more on ‘word-of-mouth’ than professional journalists for relevant news
+
 2.For the youths, news is perceived as something that they feel is relevant to them to know in their daily lives, not what they should know
+
 3.Youths are more observant than we think and do not blindly follow the news as a 'matter of fact'. 
+
 4.People are driven by different motivations and have different characteristics, that can make anyone
 feel personally strongly against/for an uncertain situation.
+
 a.Exaggerated emotions, a sense of uncertainty, feelings of no control or wanting to enhance one’s social relations/rank – all of these are feelings that can be associated with those who propagate fake news.
 b.These same people who engage in the discussion of news may unintentionally help proliferate fake news. We use this autonomy to drive a collaborative experience in verifying fake news. 
 
