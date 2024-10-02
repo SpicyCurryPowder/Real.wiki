@@ -60,6 +60,7 @@ He expressed confusion as to the purpose of the heatmap but was able to understa
 He did not know that his location would be tracked with every interaction and was concerned about the privacy issues around the same.
 The location -triggered notification had a positive feedback as the user remarked that such a function worked within the context and purpose of the application.
 
+**Feedback**
 Have a location request show up when the user first opens the app, detailing how their location will be used
 Add a label under the heatmap to better specify what the user is looking at when first confronted with the map
 Have a small description of each page maybe to show the user the purpose of each page.
@@ -89,6 +90,7 @@ Upon navigating to the verified news page, he found the verified content interes
 The live news updates enhanced his interest in staying current with updates in her location.
 The potential addition of the Location-triggered notification left a positive impression on the user as he remarked that it made the app actually usable within everyday settings.
 
+**Feedback**
 Include a test notification that triggers when the user moves around, to showcase how the notification would work within a real-world setting
 Have the verified news be different enough from the home page fact checker (maybe by making it local news) so that there's a difference between both pages
 Potentially change the second page from Verified to Local News to better identify with the content presented.
