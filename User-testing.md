@@ -61,8 +61,9 @@ Have the verify button be different if the source is verified but keep it if the
 
 User testing 3
 User testing - 3
-<img width="532" alt="image" src="https://github.com/user-attachments/assets/58aac1ff-65fc-493e-8c16-36c939b6b3fa">
-<img width="537" alt="image" src="https://github.com/user-attachments/assets/05b3c3d4-58d4-4938-a1ee-74db97435887">
+
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/58aac1ff-65fc-493e-8c16-36c939b6b3fa">
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/05b3c3d4-58d4-4938-a1ee-74db97435887">
 
 1. Objective of the Test:
 The primary objective of this user testing session was to assess how effectively the mobile app supports users in receiving and verifying news updates. The app allows users to determine if news is true, fake, or unverified, while offering tools for verification, adding sources, flagging content, receiving location-based and live news updates, voting, sharing, commenting, and viewing interactions on a heat map. The focus was on evaluating the app's performance in a social and mobile context, enabling real-time interaction, informed decision-making, and community engagement.
