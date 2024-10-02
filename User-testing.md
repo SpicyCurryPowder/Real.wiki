@@ -2,8 +2,8 @@ User testing 1
 Medium fidelity prototype
 User testing - 1
 
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/6e212e67-b9ce-4b96-9d9d-a79c5e2c930a">
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/13473c7b-f78f-44d4-817e-8f9565953154">
+<img width="200" alt="image" src="https://github.com/user-attachments/assets/6e212e67-b9ce-4b96-9d9d-a79c5e2c930a">
+<img width="200" alt="image" src="https://github.com/user-attachments/assets/13473c7b-f78f-44d4-817e-8f9565953154">
 
 1. Objective of the Test:
 The primary objective of this user testing session was to assess how effectively the mobile app supports users in receiving and verifying news updates. The app allows users to determine if news is true, fake, or unverified, while offering tools for verification, adding sources, flagging content, receiving location-based and live news updates, voting, sharing, commenting, and viewing interactions on a heat map. The focus was on evaluating the app's performance in a social and mobile context, enabling real-time interaction, informed decision-making, and community engagement.
