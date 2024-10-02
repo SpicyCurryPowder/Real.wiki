@@ -1,6 +1,6 @@
-**User testing was conducted with Figma prototype**
 
 # User testing 1
+**User testing was conducted with Figma prototype**
 Medium fidelity prototype
 User testing - 1
 
