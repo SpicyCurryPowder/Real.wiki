@@ -22,8 +22,7 @@ This paper talks draws out similarities in the people who proliferate fake news.
 4.People are driven by different motivations and have different characteristics, that can make anyone
 feel personally strongly against/for an uncertain situation.
 
-a.Exaggerated emotions, a sense of uncertainty, feelings of no control or wanting to enhance one’s social relations/rank – all of these are feelings that can be associated with those who propagate fake news.
-b.These same people who engage in the discussion of news may unintentionally help proliferate fake news. We use this autonomy to drive a collaborative experience in verifying fake news. 
+People who propagate fake news often experience exaggerated emotions, uncertainty, and a lack of control, or seek to improve their social standing. These psychological drivers may lead individuals to spread false information, sometimes unintentionally. By participating in discussions around current events, they may unknowingly contribute to the dissemination of fake news. To address this issue, leveraging individuals' autonomy to foster a collaborative experience in verifying information can be a powerful approach. Encouraging collective efforts to identify and validate news promotes shared responsibility, helping mitigate the spread of misinformation while enhancing trust in shared content. 
 
 
 # Interviews
