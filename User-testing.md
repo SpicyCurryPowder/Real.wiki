@@ -1,4 +1,4 @@
-User testing 1
+# User testing 1
 Medium fidelity prototype
 User testing - 1
 
@@ -31,9 +31,8 @@ How does the verification work for the sources does it get verified by AI if so 
 What happens if i flag the source would it be taken down just with my flagging or does it under go protocol if so whats that.
 Can i flag the news post directly instead of the sources if i find the news fake rather than the sources page. may be give both options
 
-User testing 2
-High fidelity interactive prototype
-User testing - 2
+
+# User testing - 2
 
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/acdf2869-ef98-435f-ae0e-ab68c3b86595">
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/14a0a0d9-787f-4fed-b55c-3b5dd40e090d">
@@ -59,8 +58,8 @@ Add a label under the heatmap to better specify what the user is looking at when
 Have a small description of each page maybe to show the user the purpose of each page.
 Have the verify button be different if the source is verified but keep it if the source is still unverified/false.
 
-User testing 3
-User testing - 3
+
+# User testing - 3
 
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/58aac1ff-65fc-493e-8c16-36c939b6b3fa">
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/05b3c3d4-58d4-4938-a1ee-74db97435887">
