@@ -32,11 +32,11 @@ During the research process, four in-depth interviews were conducted to gather v
 
 
 # Survey
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/afca97d6-6f8e-45ae-adda-307753e6d010">
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/1fff07ee-5e5d-4d0f-a545-ad667e2786f2">
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/2e4ccd2f-b74c-41a6-a9df-1858281d6e36">
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/4f02fe86-1c8a-435c-8bb2-64a9913be24e">
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/80fe3531-de13-465d-8641-26119c18f84d">
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/afca97d6-6f8e-45ae-adda-307753e6d010">
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/1fff07ee-5e5d-4d0f-a545-ad667e2786f2">
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/2e4ccd2f-b74c-41a6-a9df-1858281d6e36">
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/4f02fe86-1c8a-435c-8bb2-64a9913be24e">
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/80fe3531-de13-465d-8641-26119c18f84d">
 
 
 
