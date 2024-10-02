@@ -34,8 +34,9 @@ Can i flag the news post directly instead of the sources if i find the news fake
 User testing 2
 High fidelity interactive prototype
 User testing - 2
-<img width="572" alt="image" src="https://github.com/user-attachments/assets/acdf2869-ef98-435f-ae0e-ab68c3b86595">
-<img width="572" alt="image" src="https://github.com/user-attachments/assets/14a0a0d9-787f-4fed-b55c-3b5dd40e090d">
+
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/acdf2869-ef98-435f-ae0e-ab68c3b86595">
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/14a0a0d9-787f-4fed-b55c-3b5dd40e090d">
 
 1. Objective of the Test:
 The primary objective of this user testing session was to assess how effectively the mobile app supports users in receiving and verifying news updates. The app allows users to determine if news is true, fake, or unverified, while offering tools for verification, adding sources, flagging content, receiving location-based and live news updates, voting, sharing, commenting, and viewing interactions on a heat map. The focus was on evaluating the app's performance in a social and mobile context, enabling real-time interaction, informed decision-making, and community engagement.
