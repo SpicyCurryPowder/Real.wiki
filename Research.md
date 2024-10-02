@@ -39,7 +39,7 @@ Emotions
 - Frustration at the replication of misinformation by media.
 - Urgency for collective action to combat misinformation.
 
-# Pain Points
+Pain Points
 
 Overwhelming Misinformation: Keshav faces the challenge of navigating through vast amounts of misinformation daily on social media.
 Lack of Trust in Sources: He struggles with a lack of trust in social media posts, recognising the difficulty in identifying which sources are credible.
