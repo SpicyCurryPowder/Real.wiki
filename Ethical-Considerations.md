@@ -1,9 +1,15 @@
 **Introduction/ brief description**
+
 **The current Situation**
+
 **The stakeholders**
+
 **Our design intentions are**
+
 **Unethical situations with our design**
+
 **We take responsibility for**
+
 **We do not take responsibility for**
 
 In designing a solution to improve media literacy and foster healthy news consumption among youths, several ethical considerations must be carefully evaluated. First and foremost, maintaining objectivity and impartiality is crucial. As developers of a system that aims to educate rather than dictate what is ‘true’ or ‘false,’ we must avoid imposing our own biases or viewpoints on users. The solution should be designed to empower young people to critically assess news sources on their own, rather than filter or pre-determine which information is credible. This avoids infringing upon their freedom to form independent opinions and ensures that the system remains neutral.
