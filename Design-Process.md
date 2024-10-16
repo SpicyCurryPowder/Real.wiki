@@ -12,6 +12,7 @@
 # User scenario
 
 # Storyboard
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/1dc33372-cf1e-4e2c-ac50-88ca27802ed5">
 
 # User flow
 
