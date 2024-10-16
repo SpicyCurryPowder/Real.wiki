@@ -38,6 +38,7 @@ During the research process, four in-depth interviews were conducted to gather v
 
 
 # Survey
+<img width="350" alt="image" src="https://github.com/user-attachments/assets/3bd2f3d0-63e5-4722-8019-0f8b1acf2875">
 <img width="350" alt="image" src="https://github.com/user-attachments/assets/afca97d6-6f8e-45ae-adda-307753e6d010">
 <img width="350" alt="image" src="https://github.com/user-attachments/assets/1fff07ee-5e5d-4d0f-a545-ad667e2786f2">
 <img width="350" alt="image" src="https://github.com/user-attachments/assets/2e4ccd2f-b74c-41a6-a9df-1858281d6e36">
