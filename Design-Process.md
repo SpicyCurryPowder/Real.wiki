@@ -6,7 +6,7 @@
 
 # Concept ideation
 * Brainstorming method
-<img width="600" alt="image" src="">
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/38c0289d-f0b0-4186-a63f-767d556a31f3">
 
 
 # User scenario
