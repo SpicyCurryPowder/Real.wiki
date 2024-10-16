@@ -29,7 +29,11 @@ People who propagate fake news often experience exaggerated emotions, uncertaint
 # Interviews
 
 During the research process, four in-depth interviews were conducted to gather valuable insights that informed the understanding of user behaviours and perceptions, providing a foundation for the design and development of the project.
+
 <img width="350" alt="image" src="https://github.com/user-attachments/assets/7a7bf80d-cee7-45a5-bb9f-97c95fa025a7">
+<img width="350" alt="image" src="https://github.com/user-attachments/assets/573f28e6-3863-4c1f-b9ad-13d1a0637f8a">
+<img width="350" alt="image" src="https://github.com/user-attachments/assets/d9047ebf-568f-41e2-a6d2-bfc6ab44ab94">
+<img width="350" alt="image" src="https://github.com/user-attachments/assets/07ad9fd1-bf83-4477-a340-81c660ca3f71">
 
 
 
