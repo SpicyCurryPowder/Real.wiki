@@ -33,7 +33,7 @@
 * Backend - **Josephine & Shaun**
 * Heat-map functionality - **Josephine**
 * API news feed - **Shaun**
-* Post news - 
+* Post news - **Josephine**
 * Front end all pages(html and css) - **Joyce, Shaun**
 
 ## Trade show
