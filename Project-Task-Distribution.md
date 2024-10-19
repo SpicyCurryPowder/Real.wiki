@@ -43,5 +43,5 @@
 * promotional materials - **Joyce**
 * Pitch - **Joyce, Shaun & Josephine**
 
-## Wiki documentation - 
+## Wiki documentation  
 * **Joyce, Shaun & Josephine**
