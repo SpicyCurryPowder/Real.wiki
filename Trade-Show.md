@@ -20,5 +20,5 @@
 <img width="600" src="https://github.com/user-attachments/assets/b37c6da8-8698-4c0e-b2dc-15282ac76e26">
 
 ## Testing the app
-<img width="600" src="https://github.com/user-attachments/assets/a7e58234-e52c-49ed-9643-dada58e7a7ca">
+<img width="400" src="https://github.com/user-attachments/assets/a7e58234-e52c-49ed-9643-dada58e7a7ca">
 
