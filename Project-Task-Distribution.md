@@ -16,6 +16,8 @@
 ## Ideation
 * Brainstorming concept: **Shaun, Josephine & Joyce**
 
+## Ethical consideration
+
 ## Design Process
 * Affinity diagram: **Joyce**
 * Scenario
