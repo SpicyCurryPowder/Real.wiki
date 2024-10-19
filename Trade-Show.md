@@ -3,7 +3,7 @@
 
 # Promotional materials
 * Flyers
-<img width="400" src="https://github.com/user-attachments/assets/a386f480-4684-402e-8614-098a6f1f7bd1">
+<img width="400" src="https://github.com/user-attachments/assets/24f3f66e-ea56-47d7-ac65-e00b1e697f32">
 *
 <img width="400" src="https://github.com/user-attachments/assets/85d600ce-5c04-4c15-9515-63ec7c3f2fa7">
 
