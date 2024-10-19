@@ -29,17 +29,17 @@
 * User testing 2
 
 ## App development
-Backend - 
-Heat-map functionality - 
-API news feed home page
-API news feed verified news page
-Post news - 
-Front end all pages(html and css) - 
+* Backend - 
+* Heat-map functionality - 
+* API news feed home page
+* API news feed verified news page
+* Post news - 
+* Front end all pages(html and css) - 
 
 ## Trade show
-Poster
-Flyers
-promotional materials
-Pitch
+* Poster
+* Flyers
+* promotional materials
+* Pitch
 
 ## Wiki documentation 
