@@ -2,30 +2,30 @@
 
 * Joyce Priyanka Rudayaraju - Design Lead
 * Shaun Joe
-* Joesphine
+* Josephine
 * Keerthana
 
 # Contributions
 
 ## Research
-* Interviews
-* Observations
-* Literature review
-* Analysis
+* Interviews: All
+* Observations: Josephine
+* Literature review: Josephine
+* Analysis: 
 
 ## Ideation
-* Brainstorming concept
+* Brainstorming concept: Shaun & Josephine
 
 ## Design Process
-* Affinity diagram
+* Affinity diagram: Joyce
 * Scenario
 * Storyboard
-* Wireframe
-* mid-fidelity prototype
-* High-fidelity prototype
-* User flow
-* Interaction flow
-* User testing 1
+* Wireframe: Joyce
+* mid-fidelity prototype: Joyce
+* High-fidelity prototype: Joyce
+* User flow: 
+* Interaction flow: Joyce
+* User testing 1: Shaun & Joyce
 * User testing 2
 
 ## App development
