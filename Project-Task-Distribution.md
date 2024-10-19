@@ -38,7 +38,7 @@
 * Front end all pages(html and css) - **Joyce**
 
 ## Trade show
-* Poster -** Joyce**
+* Poster - ** Joyce**
 * Flyers - **Joyce**
 * promotional materials - **Joyce**
 * Pitch - **Joyce, Shaun & Josephine**
