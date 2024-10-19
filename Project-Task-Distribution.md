@@ -1,6 +1,6 @@
 # Roles and responsibilities
 
-* Joyce Priyanka Rudayaraju - Design Lead
+* Joyce Priyanka Rudayaraju - **Design Lead**
 * Shaun Joe
 * Josephine
 * Keerthana
@@ -8,7 +8,7 @@
 # Contributions
 
 ## Research
-* Interviews: All
+* Interviews: **All**
 * Observations: Josephine
 * Literature review: Josephine
 * Survey: All
