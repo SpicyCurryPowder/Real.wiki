@@ -11,8 +11,7 @@
 * Interviews: **All**
 * Observations: **Josephine**
 * Literature review: **Josephine**
-* Survey: **All**
-* Analysis: 
+* Survey: **All** 
 
 ## Ideation
 * Brainstorming concept: **Shaun, Josephine & Joyce**
