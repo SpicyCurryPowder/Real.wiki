@@ -32,10 +32,9 @@
 ## App development
 * Backend - **Josephine & Shaun**
 * Heat-map functionality - **Josephine**
-* API news feed home page
-* API news feed verified news page
+* API news feed - **Shaun**
 * Post news - 
-* Front end all pages(html and css) - **Joyce**
+* Front end all pages(html and css) - **Joyce, Shaun**
 
 ## Trade show
 * Poster - ** Joyce**
