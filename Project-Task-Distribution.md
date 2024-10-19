@@ -21,7 +21,7 @@
 * Affinity diagram: **Joyce**
 * Scenario
 * Storyboard: **Keerthana**
-* Wireframe: **Joyce**
+* Wireframe: **Joyce, Shaun, Josephine**
 * mid-fidelity prototype: **Joyce**
 * High-fidelity prototype: **Joyce**
 * User flow: 
