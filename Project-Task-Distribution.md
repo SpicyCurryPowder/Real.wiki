@@ -1,6 +1,8 @@
 # Roles and responsibilities
 
 * Joyce Priyanka Rudayaraju - Design Lead
+* Shaun Joe
+* Joesphine
 
 # Contributions
 
