@@ -45,6 +45,13 @@ During the research process, four in-depth interviews were conducted to gather v
 <img width="350" alt="image" src="https://github.com/user-attachments/assets/80fe3531-de13-465d-8641-26119c18f84d">
 
 
+# Analysis
+
+The interviews explored participants' perspectives on misinformation and fake news, highlighting the differences between the two terms. Misinformation is seen as false or misleading information shared without harmful intent, while fake news is deliberately fabricated to deceive or manipulate. Interviewees noted that social media has played a significant role in the rise of both, as algorithms prioritise sensational content and make it easier for misinformation to spread. Many pointed out that social media users often believe and share false information without checking its accuracy.
+
+The participants also shared common indicators of fake news, such as poor grammar, unknown or unreliable sources, urgency in messaging, and emotionally charged headlines. They emphasised the importance of cross-checking information with multiple credible sources, fact-checking websites, and verifying the legitimacy of sources and authors. Participants agreed that the spread of fake news often preys on individuals who do not take the time to verify facts, leading to widespread misinformation.
+
+Additionally, the interviewees discussed the broader impact of misinformation on public opinion and behavior, citing examples such as political manipulation, health misinformation, and the general erosion of trust in media. They agreed that both journalists and media outlets have a responsibility to verify information before publication, and suggested that improving media literacy, especially among younger generations, is crucial in combating the issue. Social media platforms were criticised for replicating and spreading unverified information, which further fuels the problem.
 
 
 
