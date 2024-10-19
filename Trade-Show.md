@@ -9,7 +9,7 @@
 
 # Feedback form QR code
 <img width="400" src="https://github.com/user-attachments/assets/2e237905-8bb7-4f30-9565-e3a6bd23fe4d">
-<img width="550" src="https://github.com/user-attachments/assets/6c70aa2c-ef99-4d34-902c-22f8806dae7c">
+<img width="500" src="https://github.com/user-attachments/assets/6c70aa2c-ef99-4d34-902c-22f8806dae7c">
 
 # Team 
 <img width="600" src="https://github.com/user-attachments/assets/47270543-07ec-4c99-a6de-fea0d91c72f4">
