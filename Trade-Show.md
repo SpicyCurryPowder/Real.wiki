@@ -1,2 +1,7 @@
 # Poster
 <img src="https://github.com/user-attachments/assets/d67951a9-3d83-4f3b-b044-e1d17e1d48b7">
+
+# Promotional materials
+* Flyers
+<img src="https://github.com/user-attachments/assets/a386f480-4684-402e-8614-098a6f1f7bd1">
+<img src="https://github.com/user-attachments/assets/85d600ce-5c04-4c15-9515-63ec7c3f2fa7">
