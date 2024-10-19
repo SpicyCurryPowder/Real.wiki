@@ -17,4 +17,4 @@
 # User flow
 
 # Interaction flow
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/40c52161-d159-421d-891b-0a206eb0b686">
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/40c52161-d159-421d-891b-0a206eb0b686">
