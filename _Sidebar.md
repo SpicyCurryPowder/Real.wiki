@@ -12,7 +12,7 @@
 * [Week 8 Standup](https://github.com/SpicyCurryPowder/Real/wiki/Week-8-Standup)
 * [User testing - 1](https://github.com/SpicyCurryPowder/Real/wiki/High-fidelity-prototype-(Figma)%E2%80%90-User-testing)
 * [Week 10 Standup](https://github.com/SpicyCurryPowder/Real/wiki/Week-10-Standup)
-* [Features & functionality](https://github.com/SpicyCurryPowder/Real/wiki/API)
+* [Features & functionality](https://github.com/SpicyCurryPowder/Real/wiki/Features-&-functionality)
 * [Interactive prototype](https://github.com/SpicyCurryPowder/Real/wiki/Interactive-prototype)
 * [User testing - 2](https://github.com/SpicyCurryPowder/Real/wiki/User-testing)
 * [Project task distribution](https://github.com/SpicyCurryPowder/Real/wiki/Project-Task-Distribution)
