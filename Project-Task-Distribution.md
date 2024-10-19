@@ -38,7 +38,7 @@
 
 ## Trade show
 * Poster - **Joyce**
-* Flyers - **Joyce**
+* Flyers - **Joyce, Shaun**
 * promotional materials - **Joyce**
 * Pitch - **Joyce, Shaun & Josephine**
 
