@@ -8,7 +8,7 @@
 <img width="400" src="https://github.com/user-attachments/assets/85d600ce-5c04-4c15-9515-63ec7c3f2fa7">
 
 # Feedback form QR code
-<img width="400" src="https://github.com/user-attachments/assets/2e237905-8bb7-4f30-9565-e3a6bd23fe4d">
+<img width="400" src="https://github.com/user-attachments/assets/8a4954b3-aef4-4125-8195-60025fa020fd">
 <img width="500" src="https://github.com/user-attachments/assets/6c70aa2c-ef99-4d34-902c-22f8806dae7c">
 
 # Team 
