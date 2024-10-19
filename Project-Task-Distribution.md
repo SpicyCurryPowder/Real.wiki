@@ -3,6 +3,7 @@
 * Joyce Priyanka Rudayaraju - Design Lead
 * Shaun Joe
 * Joesphine
+* Keerthana
 
 # Contributions
 
