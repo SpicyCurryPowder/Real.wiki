@@ -15,6 +15,4 @@ Figma link to the prototype: https://www.figma.com/proto/F7AYthw9gcDiVt7D194kFl/
 
 # Prototype annotations
 
-# Interaction flow
-
 # References
