@@ -1,6 +1,9 @@
 **Project - Real**
 
-* [Introduction to project](https://github.com/SpicyCurryPowder/Real/wiki/Introduction-to-project-%E2%80%90-Real)
+* [Trade show - Promotional material](https://github.com/SpicyCurryPowder/Real/wiki/Trade-Show)
+* [Mobile app - Zone link](https://github.com/SpicyCurryPowder/Real/wiki/Mobile-app-%E2%80%90-Zone-link)
+* [Interactive prototype](https://github.com/SpicyCurryPowder/Real/wiki/Interactive-prototype)
+* [Introduction to the project](https://github.com/SpicyCurryPowder/Real/wiki/Introduction-to-project-%E2%80%90-Real)
 * [Miro ‐ Project progress documentation](https://github.com/SpicyCurryPowder/Real/wiki/Miro-%E2%80%90-Project-progress-documentation)
 * [Milestone progress documentation](https://github.com/orgs/SpicyCurryPowder/projects/2/views/1)
 * [Ethical Considerations](https://github.com/SpicyCurryPowder/Real/wiki/Ethical-Considerations)
@@ -10,9 +13,7 @@
 * [Prototype progress](https://github.com/SpicyCurryPowder/Real/wiki/Prototype-progress)
 * [User testing](https://github.com/SpicyCurryPowder/Real/wiki/User-testing)
 * [Week 10 Standup](https://github.com/SpicyCurryPowder/Real/wiki/Week-10-Standup)
-* [API](https://github.com/SpicyCurryPowder/Real/wiki/API)
-* [Interactive prototype](https://github.com/SpicyCurryPowder/Real/wiki/Interactive-prototype)
+* [Features & functionality](https://github.com/SpicyCurryPowder/Real/wiki/API)
 * [References](https://github.com/SpicyCurryPowder/Real/wiki/Refrences)
-* [Trade show](https://github.com/SpicyCurryPowder/Real/wiki/Trade-Show)
-* [Mobile app - Zone link](https://github.com/SpicyCurryPowder/Real/wiki/Mobile-app-%E2%80%90-Zone-link)
+
 
