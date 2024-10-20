@@ -2,9 +2,15 @@
 <img src="https://github.com/user-attachments/assets/d67951a9-3d83-4f3b-b044-e1d17e1d48b7">
 
 # Design Process Summary and Flowchart
+
+The widespread increase in the sharing of fake news and targeted disinformation campaigns has eroded trust in traditional and social news sources, affecting people's ability to critically evaluate information they come across. This is most prevalent in the younger generation. Our solution to this problem space is Project Real. Project Real, a mobile app, aims to address these issues by providing users with location-based news, fostering community engagement, and promoting media literacy. The app's features allow users to flag, comment, share, and add sources to news articles, enhancing the accuracy of information and encouraging responsible news consumption. By incorporating contextual information and leveraging social and mobile features, Real helps users develop critical thinking skills and become more informed citizens.
+
+Given below is a flowchart that shows a top-down view of the our progress over the course of the semester: 
 <img width="1000" alt="image" src="https://github.com/user-attachments/assets/01469879-2302-4139-94c8-3411d9e6cecd">
 
 ## Design Progression
+
+To effectively tackle the problem in front of us, we had to analyse current solutions and see where they came up short. This, combined with an understanding of what our users expected of such an application enabled to gain a better understanding of the needs and requirements for the application. Our design progression, given below, details the steps we took to ensure that our final design fit both our vision for the application and what our users wanted from our application:  
 
 ### Affinity diagram
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/8ad13503-9d67-4dc0-b66e-33c6c2ce3203">
