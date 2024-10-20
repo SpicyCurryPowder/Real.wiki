@@ -1,5 +1,5 @@
 # Features
-- location-based tracking for where news are reported (takes in the user's current location when posting news)
+- location-based tracking for where news are reported (takes in the user's current location when posting or interacting with the news article.)
 - designated 'Source' page for each post so that users can append reliable sources and vote on sources they agree with
 - consolidated 'Verified News' page for all news verified by our content moderators
 - Homepage displays all recent unverified news that has gained more attention as of recently and requires more detail (requires more sources, more feedback, lacking confidence in validity of post)
