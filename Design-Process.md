@@ -40,7 +40,10 @@ University students aged between 22 - 25
 Think aloud
 
 **Evaluation**
-* 
+* Make the add button functional to see how the news post verification works. The page does not let us know if the current location is been tracked personalised page should be considered Heat map is not clear as I thought it was area news was spread across How does the verification work for the sources does it get verified by AI if so how will I know as user that it has been verified by trustable tool like AI What happens if I flag the source would it be taken down just with my flagging or does it undergo protocol if so what's that. Can I flag the news post directly instead of the sources if I find the news fake rather than the sources page? may be given both options.
+* Have a location request show up when the user first opens the app, detailing how their location will be used
+Add a label under the heat map to better specify what the user is looking at when first confronted with the map. Have a small description of each page maybe to show the user the purpose of each page. Have the verify button be different if the source is verified but keep it if the source is still unverified/false.
+* Include a test notification that triggers when the user moves around, to showcase how the notification would work within a real-world setting. Have the verified news be different enough from the home page fact checker (maybe by making it local news) so that there's a difference between both pages. Potentially change the second page from Verified to Local News to better identify with the content presented.
 
 # Interactive prototype
 
