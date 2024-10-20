@@ -93,11 +93,17 @@ Add a label under the heat map to better specify what the user is looking at whe
 ## Interaction plan
 <img width="2000" height="400" alt="image" src="https://github.com/user-attachments/assets/ac440d18-932a-4ce0-b774-9c0b2fc7a064">
 
-# Roles and responsibilities
+# Roles and Responsibilities
 
 * Joyce Priyanka Rudayaraju - **Prototype Design, Storyboards, UX Flow**
-* Shaun Joe Elapumkal - **Research, Ideation, Front-End and Back-End Development**
-* Josephine Lim - **Team Leader, Lead Developer**
+* Shaun Joe Elapumkal - **Research, Ideation, Front-End API Development, User Testing**
+* Josephine Lim - **Team Leader, Lead Developer(Front-end and Back-end), Research**
 * Keerthana Balamurugan
+
+### References
+1. Ng, L. H. X., & Taeihagh, A. (2021). How does fake news spread? Understanding pathways of disinformation spread through APIs. Policy & Internet, poi3.268. https://doi.org/10.1002/poi3.268
+2. Zhou, X., Shu, K., Phoha, V. V., Liu, H., & Zafarani, R. (2022). “This is Fake! Shared it by Mistake”:Assessing the Intent of Fake News Spreaders. Proceedings of the ACM Web Conference 2022, 3685–3694. https://doi.org/10.1145/3485447.3512264
+
+
 
 
