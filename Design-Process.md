@@ -15,7 +15,7 @@
 <img width="602" alt="image" src="https://github.com/user-attachments/assets/f823d989-1689-4d6a-8267-4e1ec9d40376">
 
 # Medium-fidelity prototype
-<img width="1600" alt="image" src="https://github.com/user-attachments/assets/25f97483-d73e-4351-9a23-ade15352f327">
+<img alt="image" src="https://github.com/user-attachments/assets/25f97483-d73e-4351-9a23-ade15352f327">
 
 # High-fidelity prototype
 After brainstorming ideas and finalising the functionality and features of the app linking back to the research data analysed we have designed the low fidelity prototype and high fidelity prototype.
