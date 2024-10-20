@@ -39,7 +39,7 @@ After brainstorming ideas and finalising the functionality and features of the a
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/58aac1ff-65fc-493e-8c16-36c939b6b3fa">
 
 **1. Objective of the Test:**
-The main goal of this user testing session was to evaluate how well the mobile app helps users receive and verify news. The app lets users determine if news is true, fake, or unverified, and offers tools for verification, adding sources, flagging content, location-based and live updates, voting, sharing, commenting, and viewing interactions on a heat map. The focus was on assessing the app's performance in a social and mobile context, enabling real-time interaction, informed decisions, and community engagement.
+The main goal of this user testing session was to evaluate how effectively the mobile app facilitates social interaction and community engagement while helping users receive and verify news. The app enables users to determine if news is true, fake, or unverified and offers tools for verification, adding sources, flagging content, location-based and live updates, voting, sharing, commenting, and viewing interactions on a heat map. The focus was on assessing the app's performance in a social and mobile context, enhancing real-time interactions and informed decision-making.
 
 **Participants**
 University students aged between 22 - 25
