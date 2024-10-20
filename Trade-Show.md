@@ -13,7 +13,7 @@
 <img width="500" src="https://github.com/user-attachments/assets/6c70aa2c-ef99-4d34-902c-22f8806dae7c">
 
 # Team 
-<img width="600" src="https://github.com/user-attachments/assets/47270543-07ec-4c99-a6de-fea0d91c72f4">
+<img width="600" src="https://github.com/user-attachments/assets/3b8e56ad-999e-4774-9bdf-f80af68a4c37">
 
 <img width="600" src="https://github.com/user-attachments/assets/d31f467e-0840-4b05-b567-d79ce207e285">
 
