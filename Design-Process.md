@@ -9,7 +9,7 @@
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/38c0289d-f0b0-4186-a63f-767d556a31f3">
 
 # Storyboard
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/1dc33372-cf1e-4e2c-ac50-88ca27802ed5">
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/1dc33372-cf1e-4e2c-ac50-88ca27802ed5">
 
 # Low-fidelity prototype
 <img width="602" alt="image" src="https://github.com/user-attachments/assets/f823d989-1689-4d6a-8267-4e1ec9d40376">
