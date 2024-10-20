@@ -1,4 +1,3 @@
-# Design process
 <img width="1000" alt="image" src="https://github.com/user-attachments/assets/01469879-2302-4139-94c8-3411d9e6cecd">
 
 # Affinity diagram
