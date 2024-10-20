@@ -28,7 +28,7 @@ Figma link to the prototype: https://www.figma.com/proto/F7AYthw9gcDiVt7D194kFl/
 
 # Interactive prototype
 
-# Interaction flow
+# Interaction plan
 <img width="2000" alt="image" src="https://github.com/user-attachments/assets/ac440d18-932a-4ce0-b774-9c0b2fc7a064">
 
 
