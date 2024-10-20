@@ -30,6 +30,7 @@ Figma link to the prototype: https://www.figma.com/proto/F7AYthw9gcDiVt7D194kFl/
 
 <img width="200" alt="image" src="https://github.com/user-attachments/assets/13473c7b-f78f-44d4-817e-8f9565953154">
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/acdf2869-ef98-435f-ae0e-ab68c3b86595">
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/58aac1ff-65fc-493e-8c16-36c939b6b3fa">
 
 **1. Objective of the Test:**
 The main goal of this user testing session was to evaluate how well the mobile app helps users receive and verify news. The app lets users determine if news is true, fake, or unverified, and offers tools for verification, adding sources, flagging content, location-based and live updates, voting, sharing, commenting, and viewing interactions on a heat map. The focus was on assessing the app's performance in a social and mobile context, enabling real-time interaction, informed decisions, and community engagement.
