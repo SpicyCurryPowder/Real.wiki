@@ -23,24 +23,26 @@
 * Scenario
 * Storyboard: **Keerthana**
 * Wireframe: **Joyce, Shaun, Josephine**
-* mid-fidelity prototype: **Joyce**
-* High-fidelity prototype: **Joyce**
+* Mid-fidelity Prototype: **Joyce**
+* High-fidelity Prototype: **Joyce**
 * User flow: 
 * Interaction flow: **Joyce**
 * User testing 1: **Shaun & Joyce**
 * User testing 2
 
-## App development
-* Backend - **Josephine & Shaun**
-* Heat-map functionality - **Josephine**
+## App development - NodeJS app
+* Front-End Dev - **Joyce, Shaun, Josephine**
+* Back-End Dev - **Josephine & Shaun**
+
+### Functionalities
+* Map functionality (marker cluster, location tracking, news posts markers) - **Josephine**
 * API news feed - **Shaun**
 * Post news - **Josephine**
-* Front end all pages(html and css) - **Joyce, Shaun**
 
 ## Trade show
 * Poster - **Joyce**
 * Flyers - **Joyce, Shaun**
-* promotional materials - **Joyce**
+* Promotional materials - **Joyce**
 * Pitch - **Joyce, Shaun & Josephine**
 
 ## Wiki documentation  
