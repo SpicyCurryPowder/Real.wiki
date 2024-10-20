@@ -22,7 +22,9 @@
 
 # Verification color codes
 In our app, we utilize a system of color coding to indicate the credibility of posts:
-<img alt="image" src="https://github.com/user-attachments/assets/1ae31af0-cfdd-4298-8a45-3ce063cfd247">
+
+<img width="200" alt="image" src="https://github.com/user-attachments/assets/9fc9bae9-37aa-49e4-b829-3046001399af">
+
 These status indicators allow users to quickly assess the credibility of the content they encounter, enhancing their ability to make informed decisions.
 
 # High-fidelity prototype
