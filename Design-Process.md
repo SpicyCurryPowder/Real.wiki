@@ -11,5 +11,10 @@
 # Storyboard
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/1dc33372-cf1e-4e2c-ac50-88ca27802ed5">
 
+# Low fidelity prototype
+
+
 # Interaction flow
 <img width="2000" alt="image" src="https://github.com/user-attachments/assets/ac440d18-932a-4ce0-b774-9c0b2fc7a064">
+
+
