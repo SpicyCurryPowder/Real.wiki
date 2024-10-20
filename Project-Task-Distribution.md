@@ -17,6 +17,7 @@
 * Brainstorming concept: **Shaun, Josephine & Joyce**
 
 ## Ethical consideration
+* Design Intentions and Design Responsibilities: **Shaun**
 
 ## Design Process
 * Affinity diagram: **Joyce**
