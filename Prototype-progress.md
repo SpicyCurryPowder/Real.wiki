@@ -13,6 +13,3 @@ Figma link to the prototype: https://www.figma.com/proto/F7AYthw9gcDiVt7D194kFl/
 # High fidelity prototype
 <img src="https://github.com/user-attachments/assets/b0c9ce55-bc5f-414c-aeee-2fb32a4de691">
 
-# Prototype annotations
-
-# References
