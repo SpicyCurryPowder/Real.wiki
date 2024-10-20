@@ -1,1 +1,0 @@
-Detailed description of mobile app 
