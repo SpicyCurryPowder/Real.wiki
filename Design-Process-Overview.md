@@ -93,4 +93,11 @@ Add a label under the heat map to better specify what the user is looking at whe
 ## Interaction plan
 <img width="2000" height="400" alt="image" src="https://github.com/user-attachments/assets/ac440d18-932a-4ce0-b774-9c0b2fc7a064">
 
+# Roles and responsibilities
+
+* Joyce Priyanka Rudayaraju - **Prototype Design, Storyboards, UX Flow**
+* Shaun Joe Elapumkal - **Research, Ideation, Front-End and Back-End Development**
+* Josephine Lim - **Team Leader, Lead Developer**
+* Keerthana Balamurugan
+
 
