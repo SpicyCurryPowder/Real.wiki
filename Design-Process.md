@@ -29,6 +29,7 @@ Figma link to the prototype: https://www.figma.com/proto/F7AYthw9gcDiVt7D194kFl/
 # User testing
 <img width= "500"  src="https://github.com/user-attachments/assets/0d8933bf-438b-407a-b903-ee69ad8273fd">
 <img width= "500"  src="https://github.com/user-attachments/assets/4d632b59-5fda-4c44-90ca-9ef34512359a">
+<img width= "500"  src="https://github.com/user-attachments/assets/fdb4390b-3588-4ea1-ba11-6e1e88a38095">
 
 # Interactive prototype
 
