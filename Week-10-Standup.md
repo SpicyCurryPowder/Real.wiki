@@ -1,3 +1,3 @@
 During the Week 10 stand-up, we were in the design process stage, with our high-fidelity prototype completed and three rounds of user testing conducted. We plan to move forward with developing the functional app.
 
-In the stand-up, we presented our design process, which was documented on our team's Miro board. We demonstrated our progress by showing how we analysed the research data, translated it into a conceptual model, and then developed our high-fidelity prototype. 
+In the stand-up, we presented our design process, which was documented on our team's Miro board. We demonstrated our progress by showing how we analysed the research data, translated it into a conceptual model, and then developed our high-fidelity prototype. The user testing provided valuable insights into how users perceive the app's use case, its usefulness, and whether the features and functionality are clear and understandable or if any aspects cause confusion.
