@@ -12,7 +12,7 @@
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/1dc33372-cf1e-4e2c-ac50-88ca27802ed5">
 
 # User flow
-<img width="600" alt="image" src="https://github.com/user-attachments/assets/f68e848f-38d7-46a6-961f-5c6de1f8f165">
+<img width="700" alt="image" src="https://github.com/user-attachments/assets/f68e848f-38d7-46a6-961f-5c6de1f8f165">
 
 # Low-fidelity prototype
 <img width="602" alt="image" src="https://github.com/user-attachments/assets/f823d989-1689-4d6a-8267-4e1ec9d40376">
