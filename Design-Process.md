@@ -20,6 +20,11 @@
 # Medium-fidelity prototype
 <img alt="image" src="https://github.com/user-attachments/assets/25f97483-d73e-4351-9a23-ade15352f327">
 
+# Verification color codes
+In our app, we utilize a system of color coding to indicate the credibility of posts:
+<img alt="image" src="https://github.com/user-attachments/assets/1ae31af0-cfdd-4298-8a45-3ce063cfd247">
+These status indicators allow users to quickly assess the credibility of the content they encounter, enhancing their ability to make informed decisions.
+
 # High-fidelity prototype
 After brainstorming ideas and finalising the functionality and features of the app linking back to the research data analysed we have designed the low fidelity prototype and high fidelity prototype.
 
