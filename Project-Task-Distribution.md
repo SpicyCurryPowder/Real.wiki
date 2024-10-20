@@ -1,7 +1,7 @@
 # Roles and responsibilities
 
 * Joyce Priyanka Rudayaraju - **Design Lead**
-* Shaun Joe
+* Shaun Joe - ** Research Lead**
 * Josephine - **Team Leader, Dev Lead**
 * Keerthana
 
@@ -20,15 +20,13 @@
 
 ## Design Process
 * Affinity diagram: **Joyce**
-* Scenario
 * Storyboard: **Keerthana**
+* User flow - **Joyce**
 * Wireframe: **Joyce, Shaun, Josephine**
 * Mid-fidelity Prototype: **Joyce**
 * High-fidelity Prototype: **Joyce**
-* User flow: 
 * Interaction flow: **Joyce**
 * User testing 1: **Shaun & Joyce**
-* User testing 2
 
 ## App development - NodeJS app
 * Front-End Dev - **Joyce, Shaun, Josephine**
