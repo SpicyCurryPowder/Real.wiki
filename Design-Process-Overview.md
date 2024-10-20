@@ -10,7 +10,7 @@ Given below is a flowchart that shows a top-down view of the our progress over t
 
 ## Design Progression
 
-To effectively tackle the problem in front of us, we had to analyse current solutions and see where they came up short. This, combined with an understanding of what our users expected of such an application enabled to gain a better understanding of the needs and requirements for the application. Our design progression, given below, details the steps we took to ensure that our final design fit both our vision for the application and what our users wanted from our application:  
+To effectively tackle the problem in front of us, we had to analyse current solutions and see where they came up short. This, combined with an understanding of what our users expected of such an application enabled to gain a better understanding of the needs and requirements for the application. Our design progression, given below, details the steps we took to ensure that our final design fit both our vision for the application and what our users wanted from our application. The screenshots are taken straight from the Miro board we used to collaborate on various aspects of the design process:  
 
 ### Affinity diagram
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/8ad13503-9d67-4dc0-b66e-33c6c2ce3203">
@@ -32,7 +32,7 @@ To effectively tackle the problem in front of us, we had to analyse current solu
 <img alt="image" src="https://github.com/user-attachments/assets/25f97483-d73e-4351-9a23-ade15352f327">
 
 ## Verification color codes
-In our app, we utilize a system of color coding to indicate the credibility of posts:
+We utilized a system of color coding to indicate the credibility of posts:
 
 <img width="200" alt="image" src="https://github.com/user-attachments/assets/9fc9bae9-37aa-49e4-b829-3046001399af">
 
@@ -58,7 +58,7 @@ University students aged between 22 - 25
 **Method used**
 Think Aloud Evaluation to assess exisiting mental schemas
 
-**Evaluation**
+**Feedback Received**
 * Make the add button functional to see how the news post verification works. The page does not let us know if the current location is been tracked personalised page should be considered Heat map is not clear as I thought it was area news was spread across How does the verification work for the sources does it get verified by AI if so how will I know as user that it has been verified by trustable tool like AI What happens if I flag the source would it be taken down just with my flagging or does it undergo protocol if so what's that. Can I flag the news post directly instead of the sources if I find the news fake rather than the sources page? may be given both options.
 * Have a location request show up when the user first opens the app, detailing how their location will be used
 Add a label under the heat map to better specify what the user is looking at when first confronted with the map. Have a small description of each page maybe to show the user the purpose of each page. Have the verify button be different if the source is verified but keep it if the source is still unverified/false.
