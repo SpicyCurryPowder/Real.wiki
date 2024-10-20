@@ -7,6 +7,7 @@
 # Functionalities
 - 'Map' tab displays a map view relative to the user's current location and charts out news in a 10km radius to the user
 - Users can view these nearby posts and quickly navigate to these posts to verify them, if they wish.
+- News post creation: users can report on live news and choose to upload a photo to capture the incident. People in the vicinity will receive notification of this news report. This is how we ensure that while news are "coming in hot", people can react aptly and be quick to verify/debunk the news.
 
 # API used
 **Leaflet:** an open-source Javascript library for mobile-friendly interactive maps. Allows for marker cluster capabilities, retrieve user’s current location and pin point exact locations of news sources
