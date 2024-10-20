@@ -33,6 +33,9 @@ Figma link to the prototype: https://www.figma.com/proto/F7AYthw9gcDiVt7D194kFl/
 **1. Objective of the Test:**
 The main goal of this user testing session was to evaluate how well the mobile app helps users receive and verify news. The app lets users determine if news is true, fake, or unverified, and offers tools for verification, adding sources, flagging content, location-based and live updates, voting, sharing, commenting, and viewing interactions on a heat map. The focus was on assessing the app's performance in a social and mobile context, enabling real-time interaction, informed decisions, and community engagement.
 
+**Participants**
+University students aged between 22 - 25
+
 **Method used**
 Think aloud
 
