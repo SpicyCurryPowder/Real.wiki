@@ -2,7 +2,7 @@
 
 * Joyce Priyanka Rudayaraju - **Design Lead**
 * Shaun Joe
-* Josephine
+* Josephine - **Team Leader, Dev Lead**
 * Keerthana
 
 # Contributions
