@@ -7,5 +7,6 @@ We also examined similar apps, such as Twitter and other social media platforms,
 Our team had insights from research and started working conceptual model for design. We started with user scenarios, storyboards and affinity diagrams. We aim to start low-fidelity and high-fidelity prototypes and move into the interactive prototype by week 9.
 
 ### Feedback received from standup:
+* Identify the target users' need for local and social features within the context. The tutor advised us to gather more specific data on how these elements could offer a suitable solution, as our research has mainly highlighted the pain points so far.
 
 
