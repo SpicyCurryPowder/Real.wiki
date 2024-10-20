@@ -30,10 +30,6 @@ These status indicators allow users to quickly assess the credibility of the con
 # High-fidelity prototype
 After brainstorming ideas and finalising the functionality and features of the app linking back to the research data analysed we have designed the low fidelity prototype and high fidelity prototype.
 
-We plan to begin working on the interactive prototype in Week 9. The team has allocated roles and responsibilities to ensure smooth progress towards this milestone.
-
-Figma link to the prototype: https://www.figma.com/proto/F7AYthw9gcDiVt7D194kFl/DECO3500?node-id=26-2&t=yTBOts1SIyd1OEKC-1
-
 <img src="https://github.com/user-attachments/assets/b0c9ce55-bc5f-414c-aeee-2fb32a4de691">
 
 # User testing
