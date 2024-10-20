@@ -52,6 +52,8 @@ Add a label under the heat map to better specify what the user is looking at whe
 
 # Interactive prototype
 
+<img width="700" alt="image" src="https://github.com/user-attachments/assets/3d32d468-1cfc-4e3c-b786-04943eaace4e">
+
 # Interaction plan
 <img width="2000" alt="image" src="https://github.com/user-attachments/assets/ac440d18-932a-4ce0-b774-9c0b2fc7a064">
 
