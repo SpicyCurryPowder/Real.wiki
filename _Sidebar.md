@@ -7,7 +7,6 @@
 * [Ethical Considerations](https://github.com/SpicyCurryPowder/Real/wiki/Ethical-Considerations)
 * [Research](https://github.com/SpicyCurryPowder/Real/wiki/Research)
 * [Design Process](https://github.com/SpicyCurryPowder/Real/wiki/Design-Process)
-* [Prototype progress](https://github.com/SpicyCurryPowder/Real/wiki/Prototype-progress)
 * [Week 8 Standup](https://github.com/SpicyCurryPowder/Real/wiki/Week-8-Standup)
 * [User testing - 1](https://github.com/SpicyCurryPowder/Real/wiki/High-fidelity-prototype-(Figma)%E2%80%90-User-testing)
 * [Week 10 Standup](https://github.com/SpicyCurryPowder/Real/wiki/Week-10-Standup)
