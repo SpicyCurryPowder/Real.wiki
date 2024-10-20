@@ -1,4 +1,14 @@
-# API
+# Features
+- location-based tracking for where news are reported (takes in the user's current location when posting news)
+- designated 'Source' page for each post so that users can append reliable sources and vote on sources they agree with
+- consolidated 'Verified News' page for all news verified by our content moderators
+- Homepage displays all recent unverified news that has gained more attention as of recently and requires more detail (requires more sources, more feedback, lacking confidence in validity of post)
+
+# Functionalities
+- 'Map' tab displays a map view relative to the user's current location and charts out news in a 10km radius to the user
+- Users can view these nearby posts and quickly navigate to these posts to verify them, if they wish.
+
+# API used
 **Leaflet:** an open-source Javascript library for mobile-friendly interactive maps. Allows for marker cluster capabilities, retrieve user’s current location and pin point exact locations of news sources
 
 * An open-source JavaScript library
