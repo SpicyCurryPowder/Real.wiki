@@ -11,8 +11,16 @@
 # Storyboard
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/1dc33372-cf1e-4e2c-ac50-88ca27802ed5">
 
-# Low fidelity prototype
+# Low-fidelity prototype
+<img width="602" alt="image" src="https://github.com/user-attachments/assets/f823d989-1689-4d6a-8267-4e1ec9d40376">
 
+# Medium-fidelity prototype
+<img width="1600" alt="image" src="https://github.com/user-attachments/assets/25f97483-d73e-4351-9a23-ade15352f327">
+
+# High-fidelity prototype
+<img src="https://github.com/user-attachments/assets/b0c9ce55-bc5f-414c-aeee-2fb32a4de691">
+
+# Interactive prototype
 
 # Interaction flow
 <img width="2000" alt="image" src="https://github.com/user-attachments/assets/ac440d18-932a-4ce0-b774-9c0b2fc7a064">
