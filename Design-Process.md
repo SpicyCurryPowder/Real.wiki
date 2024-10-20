@@ -8,13 +8,8 @@
 * Brainstorming method
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/38c0289d-f0b0-4186-a63f-767d556a31f3">
 
-
-# User scenario
-
 # Storyboard
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/1dc33372-cf1e-4e2c-ac50-88ca27802ed5">
-
-# User flow
 
 # Interaction flow
 <img width="2000" alt="image" src="https://github.com/user-attachments/assets/ac440d18-932a-4ce0-b774-9c0b2fc7a064">
