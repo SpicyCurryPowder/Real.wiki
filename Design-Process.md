@@ -26,6 +26,9 @@ Figma link to the prototype: https://www.figma.com/proto/F7AYthw9gcDiVt7D194kFl/
 
 <img src="https://github.com/user-attachments/assets/b0c9ce55-bc5f-414c-aeee-2fb32a4de691">
 
+# User testing - 1
+<img width= "500"  src="https://github.com/user-attachments/assets/024a0f2e-314a-4243-b236-adfad60fce7d">
+
 # Interactive prototype
 
 # Interaction plan
