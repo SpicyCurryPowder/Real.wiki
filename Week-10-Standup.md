@@ -1,1 +1,3 @@
-During week 10 stand up our high fidelity prototype on Figma was ready and we also had 3 user-testing done by now. 
+During the Week 10 stand-up, we were in the design process stage, with our high-fidelity prototype completed and three rounds of user testing conducted. We plan to move forward with developing the functional app.
+
+In the stand-up, we presented our design process, which was documented on our team's Miro board. We demonstrated our progress by showing how we analysed the research data, translated it into a conceptual model, and then developed our high-fidelity prototype. 
