@@ -1,37 +1,43 @@
+### Conference Poster
+<img src="https://github.com/user-attachments/assets/d67951a9-3d83-4f3b-b044-e1d17e1d48b7">
+
+# Design Process Summary and Flowchart
 <img width="1000" alt="image" src="https://github.com/user-attachments/assets/01469879-2302-4139-94c8-3411d9e6cecd">
 
-# Affinity diagram
+## Design Progression
+
+### Affinity diagram
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/8ad13503-9d67-4dc0-b66e-33c6c2ce3203">
 
-# Concept ideation
+### Concept ideation
 * Brainstorming method
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/38c0289d-f0b0-4186-a63f-767d556a31f3">
 
-# Storyboard
+### Storyboard
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/1dc33372-cf1e-4e2c-ac50-88ca27802ed5">
 
-# User flow
+### User flow
 <img width="700" alt="image" src="https://github.com/user-attachments/assets/f68e848f-38d7-46a6-961f-5c6de1f8f165">
 
-# Low-fidelity prototype
+## Low-fidelity prototype
 <img width="602" alt="image" src="https://github.com/user-attachments/assets/f823d989-1689-4d6a-8267-4e1ec9d40376">
 
-# Medium-fidelity prototype
+## Medium-fidelity prototype
 <img alt="image" src="https://github.com/user-attachments/assets/25f97483-d73e-4351-9a23-ade15352f327">
 
-# Verification color codes
+## Verification color codes
 In our app, we utilize a system of color coding to indicate the credibility of posts:
 
 <img width="200" alt="image" src="https://github.com/user-attachments/assets/9fc9bae9-37aa-49e4-b829-3046001399af">
 
 These status indicators allow users to quickly assess the credibility of the content they encounter, enhancing their ability to make informed decisions.
 
-# High-fidelity prototype
+## High-fidelity prototype
 After brainstorming ideas and finalising the functionality and features of the app linking back to the research data analysed we have designed the low fidelity prototype and high fidelity prototype.
 
 <img src="https://github.com/user-attachments/assets/b0c9ce55-bc5f-414c-aeee-2fb32a4de691">
 
-# User testing
+## User testing
 
 <img width="200" alt="image" src="https://github.com/user-attachments/assets/13473c7b-f78f-44d4-817e-8f9565953154">
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/acdf2869-ef98-435f-ae0e-ab68c3b86595">
@@ -44,7 +50,7 @@ The main goal of this user testing session was to evaluate how effectively the m
 University students aged between 22 - 25
 
 **Method used**
-Think aloud
+Think Aloud Evaluation to assess exisiting mental schemas
 
 **Evaluation**
 * Make the add button functional to see how the news post verification works. The page does not let us know if the current location is been tracked personalised page should be considered Heat map is not clear as I thought it was area news was spread across How does the verification work for the sources does it get verified by AI if so how will I know as user that it has been verified by trustable tool like AI What happens if I flag the source would it be taken down just with my flagging or does it undergo protocol if so what's that. Can I flag the news post directly instead of the sources if I find the news fake rather than the sources page? may be given both options.
@@ -52,7 +58,7 @@ Think aloud
 Add a label under the heat map to better specify what the user is looking at when first confronted with the map. Have a small description of each page maybe to show the user the purpose of each page. Have the verify button be different if the source is verified but keep it if the source is still unverified/false.
 * Include a test notification that triggers when the user moves around, to showcase how the notification would work within a real-world setting. Have the verified news be different enough from the home page fact checker (maybe by making it local news) so that there's a difference between both pages. Potentially change the second page from Verified to Local News to better identify with the content presented.
 
-# Interactive prototype
+## Interactive prototype
 
 **Home page**
 
@@ -78,7 +84,7 @@ Add a label under the heat map to better specify what the user is looking at whe
 
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/f69b31fa-e9cf-4e1b-80ac-4ef4a36ebd67">
 
-# Interaction plan
+## Interaction plan
 <img width="2000" height="400" alt="image" src="https://github.com/user-attachments/assets/ac440d18-932a-4ce0-b774-9c0b2fc7a064">
 
 
