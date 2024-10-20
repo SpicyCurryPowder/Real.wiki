@@ -1,7 +1,6 @@
 **Project - Real**
 
 * [Trade show - Promotional material](https://github.com/SpicyCurryPowder/Real/wiki/Trade-Show)
-* [Mobile app - Zone link](https://github.com/SpicyCurryPowder/Real/wiki/Mobile-app-%E2%80%90-Zone-link)
 * [Introduction to the project](https://github.com/SpicyCurryPowder/Real/wiki/Introduction-to-project-%E2%80%90-Real)
 * [Miro ‐ Project progress documentation](https://github.com/SpicyCurryPowder/Real/wiki/Miro-%E2%80%90-Project-progress-documentation)
 * [Milestone progress documentation](https://github.com/orgs/SpicyCurryPowder/projects/2/views/1)
