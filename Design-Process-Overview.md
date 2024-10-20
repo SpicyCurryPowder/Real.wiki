@@ -49,16 +49,16 @@ After brainstorming ideas and finalising the functionality and features of the a
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/acdf2869-ef98-435f-ae0e-ab68c3b86595">
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/58aac1ff-65fc-493e-8c16-36c939b6b3fa">
 
-**1. Objective of the Test:**
+**Objective of the Test:**
 The main goal of this user testing session was to evaluate how effectively the mobile app facilitates social interaction and community engagement while helping users receive and verify news. The app enables users to determine if news is true, fake, or unverified and offers tools for verification, adding sources, flagging content, location-based and live updates, voting, sharing, commenting, and viewing interactions on a heat map. The focus was on assessing the app's performance in a social and mobile context, enhancing real-time interactions and informed decision-making.
 
-**Participants**
+**Participants:**
 University students aged between 22 - 25
 
-**Method used**
+**Method Used:**
 Think Aloud Evaluation to assess exisiting mental schemas
 
-**Feedback Received**
+**Feedback Received:**
 * Make the add button functional to see how the news post verification works. The page does not let us know if the current location is been tracked personalised page should be considered Heat map is not clear as I thought it was area news was spread across How does the verification work for the sources does it get verified by AI if so how will I know as user that it has been verified by trustable tool like AI What happens if I flag the source would it be taken down just with my flagging or does it undergo protocol if so what's that. Can I flag the news post directly instead of the sources if I find the news fake rather than the sources page? may be given both options.
 * Have a location request show up when the user first opens the app, detailing how their location will be used
 Add a label under the heat map to better specify what the user is looking at when first confronted with the map. Have a small description of each page maybe to show the user the purpose of each page. Have the verify button be different if the source is verified but keep it if the source is still unverified/false.
