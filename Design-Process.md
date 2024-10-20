@@ -54,7 +54,8 @@ Add a label under the heat map to better specify what the user is looking at whe
 
 **Home Page**
 
-<img width="600" alt="image" src="https://github.com/user-attachments/assets/3d32d468-1cfc-4e3c-b786-04943eaace4e">
+<img width="550" alt="image" src="https://github.com/user-attachments/assets/3d32d468-1cfc-4e3c-b786-04943eaace4e">
+<img width="550" alt="image" src="https://github.com/user-attachments/assets/d6b8ad51-85b7-4c24-833a-512d8552a97d">
 
 # Interaction plan
 <img width="2000" alt="image" src="https://github.com/user-attachments/assets/ac440d18-932a-4ce0-b774-9c0b2fc7a064">
