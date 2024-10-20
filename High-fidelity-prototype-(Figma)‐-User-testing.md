@@ -7,7 +7,7 @@ User testing - 1
 <img width="200" alt="image" src="https://github.com/user-attachments/assets/13473c7b-f78f-44d4-817e-8f9565953154">
 
 **1. Objective of the Test:**
-The primary objective of this user testing session was to assess how effectively the mobile app supports users in receiving and verifying news updates. The app allows users to determine if news is true, fake, or unverified, while offering tools for verification, adding sources, flagging content, receiving location-based and live news updates, voting, sharing, commenting, and viewing interactions on a heat map. The focus was on evaluating the app's performance in a social and mobile context, enabling real-time interaction, informed decision-making, and community engagement.
+The main goal of this user testing session was to evaluate how effectively the mobile app facilitates social interaction and community engagement while helping users receive and verify news. The app enables users to determine if news is true, fake, or unverified and offers tools for verification, adding sources, flagging content, location-based and live updates, voting, sharing, commenting, and viewing interactions on a heat map. The focus was on assessing the app's performance in a social and mobile context, enhancing real-time interactions and informed decision-making.
 
 **2.  Participant**
 1 of the participant was university student age 23, the participant is active social media user and familiar with interacting with social features such as sharing, uploading, and flagging content on digital platforms.
@@ -42,7 +42,7 @@ Can i flag the news post directly instead of the sources if i find the news fake
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/14a0a0d9-787f-4fed-b55c-3b5dd40e090d">
 
 **1. Objective of the Test:**
-The primary objective of this user testing session was to assess how effectively the mobile app supports users in receiving and verifying news updates. The app allows users to determine if news is true, fake, or unverified, while offering tools for verification, adding sources, flagging content, receiving location-based and live news updates, voting, sharing, commenting, and viewing interactions on a heat map. The focus was on evaluating the app's performance in a social and mobile context, enabling real-time interaction, informed decision-making, and community engagement.
+The main goal of this user testing session was to evaluate how effectively the mobile app facilitates social interaction and community engagement while helping users receive and verify news. The app enables users to determine if news is true, fake, or unverified and offers tools for verification, adding sources, flagging content, location-based and live updates, voting, sharing, commenting, and viewing interactions on a heat map. The focus was on assessing the app's performance in a social and mobile context, enhancing real-time interactions and informed decision-making.
 
 **2.  Participant**
 1 of the 2 participant I evaluated was a university student aged 25, the participant is active social media user and familiar with interacting with social features such as sharing, uploading, and flagging content on digital platforms.
@@ -73,7 +73,7 @@ Have the verify button be different if the source is verified but keep it if the
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/05b3c3d4-58d4-4938-a1ee-74db97435887">
 
 **1. Objective of the Test:**
-The primary objective of this user testing session was to assess how effectively the mobile app supports users in receiving and verifying news updates. The app allows users to determine if news is true, fake, or unverified, while offering tools for verification, adding sources, flagging content, receiving location-based and live news updates, voting, sharing, commenting, and viewing interactions on a heat map. The focus was on evaluating the app's performance in a social and mobile context, enabling real-time interaction, informed decision-making, and community engagement.
+The main goal of this user testing session was to evaluate how effectively the mobile app facilitates social interaction and community engagement while helping users receive and verify news. The app enables users to determine if news is true, fake, or unverified and offers tools for verification, adding sources, flagging content, location-based and live updates, voting, sharing, commenting, and viewing interactions on a heat map. The focus was on assessing the app's performance in a social and mobile context, enhancing real-time interactions and informed decision-making.
 
 **2.  Participant**
 The second participant I evaluated was a university student aged 23, the participant is active social media user and familiar with interacting with social features such as sharing, uploading, and flagging content on digital platforms while also being an avid reddit user.
