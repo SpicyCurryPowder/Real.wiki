@@ -1,6 +1,6 @@
 # Roles and responsibilities
 
-* Joyce Priyanka Rudayaraju - **Design Lead**
+* Joyce Priyanka Rudayaraju - **Design Lead, Prototype Development, Research, Front-End Dev**
 * Shaun Joe - **Research Lead, Prototype Development**
 * Josephine - **Team Leader, Dev Lead**
 * Keerthana
