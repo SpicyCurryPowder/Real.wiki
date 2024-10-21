@@ -95,7 +95,7 @@ Add a label under the heat map to better specify what the user is looking at whe
 
 ## Roles and Responsibilities
 
-* Joyce Priyanka Rudayaraju - **Prototype Design, Storyboards, UX Flow**
+* Joyce Priyanka Rudayaraju - **Lead Designer, Prototype Design, UX Flow, Front-end, User testing**
 * Shaun Joe Elapumkal - **Research, Ideation, Front-End API Development, User Testing**
 * Josephine Lim - **Team Leader, Lead Developer(Front-end and Back-end), Research**
 * Keerthana Balamurugan
