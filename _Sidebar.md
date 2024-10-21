@@ -1,7 +1,6 @@
 **Project - Real**
 
 * [Home](https://github.com/SpicyCurryPowder/Real/wiki)
-* [Trade show - Promotional material](https://github.com/SpicyCurryPowder/Real/wiki/Trade-Show)
 * [Introduction to the project](https://github.com/SpicyCurryPowder/Real/wiki/Introduction-to-project-%E2%80%90-Real)
 * [Miro ‐ Project progress documentation](https://github.com/SpicyCurryPowder/Real/wiki/Miro-%E2%80%90-Project-progress-documentation)
 * [Milestone progress documentation](https://github.com/orgs/SpicyCurryPowder/projects/2/views/1)
@@ -12,6 +11,7 @@
 * [User testing - 1](https://github.com/SpicyCurryPowder/Real/wiki/High-fidelity-prototype-(Figma)%E2%80%90-User-testing)
 * [Week 10 Standup](https://github.com/SpicyCurryPowder/Real/wiki/Week-10-Standup)
 * [Features & functionality](https://github.com/SpicyCurryPowder/Real/wiki/Features-&-functionality)
+* [Trade show - Promotional material](https://github.com/SpicyCurryPowder/Real/wiki/Trade-Show)
 * [Project task distribution](https://github.com/SpicyCurryPowder/Real/wiki/Project-Task-Distribution)
 * [References](https://github.com/SpicyCurryPowder/Real/wiki/Refrences)
 
