@@ -28,6 +28,7 @@
 * High-fidelity Prototype: **Joyce**
 * Interaction flow: **Joyce**
 * User testing 1: **Shaun & Joyce**
+* Interactive prototype annotations: **Joyce**
 
 ## App development - NodeJS app
 * Front-End Dev - **Joyce, Shaun, Josephine**
