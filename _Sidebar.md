@@ -1,7 +1,7 @@
 **Project - Real**
 
 * [Home](https://github.com/SpicyCurryPowder/Real/wiki)
-* [Home](https://github.com/SpicyCurryPowder/Real/wiki/Link-to-prototype)
+* [Link to prototype](https://github.com/SpicyCurryPowder/Real/wiki/Link-to-prototype)
 * [Introduction to the project](https://github.com/SpicyCurryPowder/Real/wiki/Introduction-to-project-%E2%80%90-Real)
 * [Miro ‐ Project progress documentation](https://github.com/SpicyCurryPowder/Real/wiki/Miro-%E2%80%90-Project-progress-documentation)
 * [Milestone progress documentation](https://github.com/orgs/SpicyCurryPowder/projects/2/views/1)
