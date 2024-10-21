@@ -4,7 +4,7 @@ Project Real is a mobile app that helps users navigate news intelligently with f
 
 The wiki pages can be viewed by navigating through the side bar on the right !
 
-<img width="400" src="https://github.com/user-attachments/assets/85d600ce-5c04-4c15-9515-63ec7c3f2fa7">
+<img width="200" src="https://github.com/user-attachments/assets/85d600ce-5c04-4c15-9515-63ec7c3f2fa7">
 
 
-<img width="400" src="https://github.com/user-attachments/assets/24f3f66e-ea56-47d7-ac65-e00b1e697f32">
+<img width="200" src="https://github.com/user-attachments/assets/24f3f66e-ea56-47d7-ac65-e00b1e697f32">
